@@ -4,6 +4,8 @@
 
 DeepSeek Harness（`dsh`）是由 [DeepSeek AI](https://deepseek.com) 开发的开源 agent harness（智能体框架）。
 
+> **Fork 说明（dz3ai）**：本 fork 跟踪上游 master，不改动任何产品代码。唯一的增项是一条自动化发布流水线：上游发布新的 `dsh-v*` tag 时，本 fork 自动同步 master，从同步后的 master commit 构建**未签名的 Linux x64 桌面 AppImage**，并发布到 [Releases](https://github.com/dz3ai/deepseek-harness/releases)，附 SHA-256、捆绑运行时冒烟检查结果和中英双语说明。这些构建仅供本地测试，不是官方产物。
+
 它构建于**一切皆插件**的架构之上，由 [Cordis](https://github.com/cordiverse/cordis) 驱动，其设计参见论文 [_A Programming Paradigm for Spatiotemporal Composability_](https://arxiv.org/abs/2608.25512)。
 
 文档：[https://deepseek-harness.github.io/deepseek-harness/](https://deepseek-harness.github.io/deepseek-harness/)
