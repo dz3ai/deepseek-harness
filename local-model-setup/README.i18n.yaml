@@ -1,0 +1,28 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write local-model-setup/README.md
+/local-model-services-and-gateways:
+  en: baa6439707c50095
+  zh: b307ba3be7d6aa26
+/local-model-services-and-gateways/prepare-the-endpoint:
+  en: 80bae017b61c93ee
+  zh: 1a234d277b13f730
+/local-model-services-and-gateways/protocol-and-base-url:
+  en: ed5922f3797e18bd
+  zh: 48d7c3739219505c
+/local-model-services-and-gateways/configure-in-the-app:
+  en: cb1f393564b16ef0
+  zh: 123117abf5148dd0
+/local-model-services-and-gateways/preconfigure-with-yaml:
+  en: 190746b62e76fd77
+  zh: 233e6e83e38f9a37
+/local-model-services-and-gateways/isolated-network-notes:
+  en: 45c7702799a38a5e
+  zh: 0a198128a423632c
+/local-model-services-and-gateways/verify-and-troubleshoot:
+  en: a0a1998a24933021
+  zh: 86d8a79cf9f37396
+/local-model-services-and-gateways/further-reading:
+  en: 3062dc97983b875e
+  zh: 19c9bce3a485e516
