@@ -4,7 +4,7 @@ English | [中文](README.zh.md)
 
 DeepSeek Harness (`dsh`) is an open-source agent harness developed by [DeepSeek AI](https://deepseek.com).
 
-> **Fork note (dz3ai):** this fork tracks upstream master with no product-code changes. Its one addition is an automated release pipeline: when upstream publishes a new `dsh-v*` tag, the fork syncs, builds an **unsigned Linux x64 desktop AppImage** from the synced master commit, and publishes it under [Releases](https://github.com/dz3ai/deepseek-harness/releases) with SHA-256, bundled-runtime smoke-check status, and bilingual notes. These builds are for local testing and are not official artifacts.
+> **Fork note (dz3ai):** this fork tracks upstream master with no product-code changes. Its one addition is an automated release pipeline: when upstream publishes a new `dsh-v*` tag, the fork syncs, builds an **unsigned Linux x64 desktop AppImage from the upstream tag commit** (so the artifact version matches the official tag), and publishes it under [Releases](https://github.com/dz3ai/deepseek-harness/releases) with SHA-256, bundled-runtime smoke-check status, and bilingual notes. These builds are for local testing and are not official artifacts.
 
 It is built on an **everything-is-a-plugin** architecture and powered by [Cordis](https://github.com/cordiverse/cordis), whose design is described in [_A Programming Paradigm for Spatiotemporal Composability_](https://arxiv.org/abs/2608.25512).
 
